@@ -28,7 +28,7 @@ body:
     id: good
     attributes:
       label: よかった所
-      placeholder: 例）片麻岩と結晶片岩のちがいがわかった
+      placeholder: 例）「規約をつくる・変える」ときの決め方がわかった
     validations:
       required: false
   - type: textarea
